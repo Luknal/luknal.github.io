@@ -20,5 +20,11 @@ Example:
 
 {% include image-gallery.html images="scope.jpg" height="500" %}
 
+## Results
+
+Simulation vs. measured pressure along the beam axis (propagation curve) and across the beam (beam pattern):
+
+{% include image-gallery.html images="propagation-curve.png, beam-pattern.png" height="400" %}
+
 
 ---
